@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frontend Docs - learn HTML, CSS and JavaScript</title>
+<meta name="description" content="Free, readable docs for learning frontend web development: HTML, CSS, JavaScript and practice.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="top">
+  <button id="menuBtn" class="btn menu-btn" aria-controls="nav" aria-expanded="false">Menu</button>
+  <a class="brand" href="#/"><img src="logo.jpg" alt="Frontend-h logo" class="logo"><span>Frontend Docs</span></a>
+  <input id="search" type="search" placeholder="Search the docs" aria-label="Search the docs" autocomplete="off">
+  <button id="themeBtn" class="btn" aria-pressed="false">Dark</button>
+</header>
+<div class="shell">
+  <nav id="nav" class="nav" aria-label="Lessons"></nav>
+  <main id="content" class="content" tabindex="-1"></main>
+  <aside id="toc" class="toc" aria-label="On this page"></aside>
+</div>
+<footer class="foot">Frontend Docs is a free reading site. It has no accounts, no tracking and no ads. Lesson facts were checked against MDN Web Docs on 2026-11-28 (sources are listed under each lesson). The text has not been reviewed by a person yet.</footer>
+<noscript><p class="nojs">This site needs JavaScript on to show the lessons.</p></noscript>
+<script src="markdown.js"></script>
+<script src="lessons.js"></script>
+<script src="sources.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
